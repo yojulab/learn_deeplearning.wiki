@@ -1,1 +1,1 @@
-Welcome to the learn_deeplearning wiki!
+- [Welcome to the learn_deeplearning wiki!](http://introtodeeplearning.com/)
