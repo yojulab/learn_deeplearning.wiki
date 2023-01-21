@@ -1,2 +1,2 @@
 - [Welcome to the learn_deeplearning wiki!](http://introtodeeplearning.com/)
-- [#chatgpt](https://www.youtube.com/hashtag/chatgpt) [#pictory](https://www.youtube.com/hashtag/pictory) [#youtube](https://www.youtube.com/hashtag/youtube) Chat GPT를 이용해 AI 유튜브 영상 10분만에 만들었어요. 여러분 AI 맘껏 이용하세요.
+- [#chatgpt](https://www.youtube.com/hashtag/chatgpt) [#pictory](https://www.youtube.com/hashtag/pictory) [#youtube](https://www.youtube.com/hashtag/youtube) [Chat GPT를 이용해 AI 유튜브 영상 10분만에 만들었어요. 여러분 AI 맘껏 이용하세요.](https://youtu.be/AudNUrLgL-0)
