@@ -1,4 +1,3 @@
-### [LLM](https://github.com/yojulab/learn_NaturalLanguageProcessing/wiki)
 ### playground
 - [MLP](https://playground.tensorflow.org/)
 - [CNN](https://poloclub.github.io/cnn-explainer/)
@@ -6,3 +5,7 @@
 - [GAN](https://poloclub.github.io/ganlab/)
 - [Yolo-v7](https://huggingface.co/spaces/akhaliq/yolov7) -> [git](https://github.com/WongKinYiu/yolov7)
 - [openai/gym-git](https://github.com/openai/gym/wiki)
+### [LLM](https://github.com/yojulab/learn_NaturalLanguageProcessing/wiki)
+### 최신 AI 논문
+- [paperswithcode](https://paperswithcode.com/methods)
+- [arxiv](https://arxiv-sanity-lite.com/)
