@@ -1,1 +1,2 @@
 - [Welcome to the learn_deeplearning wiki!](http://introtodeeplearning.com/)
+- [최신 정보 GPT 할리우드 시위, 딥마인드 기본 소득, 오감 느끼는 AI, 묻지마 AI 투자 광풍 등 최신 AI 뉴스](https://youtu.be/KvLNFZ1mCrI)
