@@ -1,4 +1,5 @@
 ### playground
+- [gradio](https://www.gradio.app/playground)
 - [MLP](https://playground.tensorflow.org/)
 - [CNN](https://poloclub.github.io/cnn-explainer/)
 - [word Projector](https://projector.tensorflow.org/)
