@@ -1,3 +1,5 @@
+### 주요 링크
+- Toolify.ai : 모든 생성용 AI 솔루션 집합소
 ### playground
 - [gradio](https://www.gradio.app/playground)
 - [MLP](https://playground.tensorflow.org/)
