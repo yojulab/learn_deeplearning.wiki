@@ -1,0 +1,1 @@
+- [챗GPT가 불러온 변화, 차세대 AI 대세는 AI 풀스택? [북툰 과학다큐]](https://youtu.be/Fo-6BWKeerw)
