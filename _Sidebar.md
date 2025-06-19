@@ -10,5 +10,5 @@
 - [openai/gym-git](https://github.com/openai/gym/wiki)
 ### [LLM](https://github.com/yojulab/learn_NaturalLanguageProcessing/wiki)
 ### 최신 AI 논문
-- [Future of Work with AI Agents:](https://arxiv.org/pdf/2506.06576)
+- [Future of Work with AI Agents: p.14](https://arxiv.org/pdf/2506.06576)
 - [paperswithcode](https://paperswithcode.com/methods)
