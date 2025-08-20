@@ -1,5 +1,8 @@
 ### 주요 링크
 - Toolify.ai : 모든 생성용 AI 솔루션 집합소
+- (artificialanalysis)[https://artificialanalysis.ai/]
+- (modelark)(https://www.byteplus.com/en/experience/modelark) : 영상 생성
+
 ### playground
 - [gradio](https://www.gradio.app/playground)
 - [MLP](https://playground.tensorflow.org/)
